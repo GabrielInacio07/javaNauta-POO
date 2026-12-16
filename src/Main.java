@@ -1,24 +1,27 @@
-import model.Polimorfismo.Calculadora;
-import model.Polimorfismo.Carro;
-import model.Polimorfismo.Transporte;
+import model.Abstracao.Cliente;
+import model.Abstracao.Endereco;
+import model.Abstracao.Funcionario;
+import model.Abstracao.Pessoa;
+
+import java.util.List;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        int numberInt = 10;
-        int numberInt2 = 20;
+        Endereco end = new Endereco("Rua A", "100", "Maringá", "PR");
 
-        double numberDouble = 10.5;
-        double numberDouble2 = 30.5;
+        Funcionario f = new Funcionario("Gabriel", "123", end, "Dev", 5000);
+        Cliente c = new Cliente("Maria", "456", end);
 
-        Transporte transporte = new Transporte();
-        Carro carrro = new Carro();
+        System.out.println(f.exibirDados());
+        System.out.println(c.exibirDados());
+        System.out.println("Salário: " + f.calcularSalario());
 
-        System.out.println(Calculadora.somar(numberInt, numberInt2));
-        System.out.println(Calculadora.somar(numberDouble, numberDouble2));
+        List<Pessoa> pessoas = List.of(f, c);
+        for (Pessoa p : pessoas) {
+            System.out.println(p.getTipo());
 
-        transporte.mover();
-        carrro.mover();
+        }
     }
 }
