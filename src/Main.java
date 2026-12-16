@@ -1,13 +1,13 @@
-import model.ContaBancaria;
+import model.herança.Cachorro;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        ContaBancaria bancaria = new ContaBancaria(500.00, "Joao");
+        Cachorro dog = new Cachorro();
 
-        bancaria.showDetails();
-        bancaria.setSaldo(bancaria.getSaldo() + 500);
-        bancaria.showDetails();
+        dog.emitirSom("latindo");
+        dog.comer("Ração");
+        dog.dormir();
     }
 }

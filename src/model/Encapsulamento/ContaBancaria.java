@@ -1,4 +1,6 @@
-package model;
+package model.Encapsulamento;
+
+import model.Construcao;
 
 public class ContaBancaria implements Construcao {
 
