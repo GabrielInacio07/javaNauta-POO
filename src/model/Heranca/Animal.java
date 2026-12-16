@@ -1,4 +1,4 @@
-package model.herança;
+package model.Heranca;
 
 public class Animal {
 
