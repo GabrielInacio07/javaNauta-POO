@@ -1,18 +1,14 @@
 import model.House;
+import model.Utils;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        House casa = new House();
+        Integer cpf = 1111111;
 
-        casa.metragem = 60;
-        casa.numberQuartos = 5;
-        casa.numberBanheiro = 2;
-        casa.cor = "AZUL";
-        casa.material = "Alvenaria";
+        String cpfString = Utils.convertString(cpf);
 
-        casa.showHouse();
-
+        System.out.println(cpfString);
     }
 }
