@@ -1,14 +1,15 @@
 import model.House;
-import model.Utils;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        Integer cpf = 1111111;
+            House house = new House();
 
-        String cpfString = Utils.convertString(cpf);
+            house.cor = "Preto";
+            house.showHouse();
 
-        System.out.println(cpfString);
+            house.pintar("Azul");
+            house.showHouse();
     }
 }
