@@ -1,15 +1,13 @@
-import model.House;
+import model.ContaBancaria;
 
 public class Main {
 
     public static void main(String[] args) {
 
-            House house = new House();
+        ContaBancaria bancaria = new ContaBancaria(500.00, "Joao");
 
-            house.cor = "Preto";
-            house.showHouse();
-
-            house.pintar("Azul");
-            house.showHouse();
+        bancaria.showDetails();
+        bancaria.setSaldo(bancaria.getSaldo() + 500);
+        bancaria.showDetails();
     }
 }

@@ -5,12 +5,8 @@ public class House implements Construcao {
     public String cor;
 
     @Override
-    public void showHouse(){
+    public void showDetails() {
         System.out.println("Cor: " + cor);
     }
 
-    @Override
-    public void pintar(String newCor) {
-        cor = newCor;
-    }
 }
